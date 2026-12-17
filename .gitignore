@@ -1,0 +1,7 @@
+# docker-stacks (fabimeie36) local ignores
+dist/
+*.swp
+.cache/
+*.bak
+.env
+data/
